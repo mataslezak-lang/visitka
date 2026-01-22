@@ -1,0 +1,8 @@
+Vypracujte webovou stránku podle předlohy wellbeing_zadani.jpg.
+
+Použijte přiložené texty a obrázky.
+
+Použitý font - Arial
+Použité barvy - #000080, rgba(0, 0, 128, .2), #000000, #FFFFFF 
+Šířka kontejneru - 1100px
+Odsazení 16px nebo 32px

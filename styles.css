@@ -1,0 +1,14 @@
+
+#main-container {
+  width: 1100px;
+  margin-top: 32px;
+  display: grid;
+  justify-content: center;
+}
+.vechno {
+  margin-top: 32px;
+}
+
+.idkproctonefunguje {
+  padding: 32px;
+}
